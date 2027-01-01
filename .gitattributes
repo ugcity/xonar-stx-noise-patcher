@@ -1,0 +1,8 @@
+* text eol=lf
+/run-patch.cmd -text whitespace=cr-at-eol
+/restore.cmd -text whitespace=cr-at-eol
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/downloads export-ignore
+/downloads/*.zip binary
+/downloads/*.sha256 text eol=lf
